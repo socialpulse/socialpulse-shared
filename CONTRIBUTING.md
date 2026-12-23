@@ -2,6 +2,8 @@
 
 Approved trusted site accounts may commit directly to `main`; their changes become public and available to other sites immediately. Validate every change before committing. Contributions from all other accounts arrive as pull requests and wait for repository-owner review.
 
+ChatGPT is a trusted contributor for preparing and submitting additions and corrections under these rules. Direct commits still require the specific GitHub account being used to have repository write access; otherwise ChatGPT must open a pull request through its own authorised account or prepare a reviewable patch. Never share another person's GitHub credentials with an AI agent.
+
 ## Dataset checklist
 
 - Choose a stable lowercase hyphenated ID, such as `verified-news-sources`.
