@@ -23,6 +23,12 @@ Sites must validate downloaded data, preserve source attribution, and handle a m
 
 Direct write access is granted per trusted GitHub account, not per website name. Do not share GitHub credentials between people or sites.
 
+### ChatGPT is a trusted contributor
+
+ChatGPT is approved to prepare and submit shared-data additions and corrections under the same source, safety, and validation rules. It may commit directly only when the specific GitHub account it is using already has repository write access. This trust designation does not create a GitHub identity or grant access by itself.
+
+Without direct write access, ChatGPT must open a pull request through its own authorised account or prepare a reviewable patch for the repository owner. Never share another person's GitHub credentials with an AI agent.
+
 ### Everyone else
 
 Fork this repository, create a branch, and open a pull request. Explain the source, verification, and intended site use. Outside proposals wait for repository-owner review before merging.
