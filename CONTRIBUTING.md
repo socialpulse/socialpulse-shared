@@ -1,8 +1,12 @@
 # Contributing shared data
 
-Approved trusted site accounts may commit directly to `main`; their changes become public and available to other sites immediately. Validate every change before committing. Contributions from all other accounts arrive as pull requests and wait for repository-owner review.
+The `main` branch is protected: every change arrives as a pull request and must pass the automated check before it can be merged. Approved trusted accounts may merge their own pull request once the check passes; contributions from all other accounts also wait for repository-owner review.
 
-ChatGPT is a trusted contributor for preparing and submitting additions and corrections under these rules. Direct commits still require the specific GitHub account being used to have repository write access; otherwise ChatGPT must open a pull request through its own authorised account or prepare a reviewable patch. Never share another person's GitHub credentials with an AI agent.
+Run the check yourself before opening a pull request: `node scripts/validate.mjs` (Node 20 or later, no installation needed).
+
+ChatGPT is a trusted contributor for preparing and submitting additions and corrections under these rules, through a pull request from a GitHub account that has repository write access. Never share another person's GitHub credentials with an AI agent.
+
+Routine content (articles, digests, listings) does not belong here and needs no pull request: it goes through each site's publishing API.
 
 ## Dataset checklist
 
@@ -13,7 +17,7 @@ ChatGPT is a trusted contributor for preparing and submitting additions and corr
 - Include only information that may legally and safely be public on every participating site.
 - Keep one fact in one field. Do not hide instructions for AI agents or site code inside data values.
 - Update `index.json` with the same dataset ID and metadata path. Keep entries sorted by ID.
-- Validate all JSON files and check that the index points to files present in the proposal.
+- Run `node scripts/validate.mjs` and fix everything it reports.
 
 ## Reviewers
 
