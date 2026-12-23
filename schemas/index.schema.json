@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/socialpulse/socialpulse-shared/main/schemas/index.schema.json",
+  "title": "Social Pulse shared dataset index",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "updated_at", "datasets"],
+  "properties": {
+    "version": { "const": 1 },
+    "updated_at": { "type": "string", "format": "date" },
+    "datasets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "title", "metadata", "records"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+          "title": { "type": "string", "minLength": 3, "maxLength": 160 },
+          "metadata": { "type": "string", "pattern": "^datasets/[a-z0-9]+(?:-[a-z0-9]+)*/metadata\\.json$" },
+          "records": { "type": "string", "pattern": "^datasets/[a-z0-9]+(?:-[a-z0-9]+)*/records\\.(json|csv)$" }
+        }
+      }
+    }
+  }
+}
