@@ -14,26 +14,28 @@ Sites must validate downloaded data, preserve source attribution, and handle a m
 
 ## Add or correct data
 
-### Approved trusted site accounts
+### Approved trusted contributors
+
+The `main` branch is protected. Nobody commits to it directly, including trusted accounts and the repository owner.
 
 1. Use the GitHub account the repository owner approved for your site.
-2. Validate the change locally, following `CONTRIBUTING.md` and `datasets/README.md`.
-3. Commit directly to `main`, including the source, verification date, and updated `index.json`.
-4. Treat every commit as immediately public and immediately available to every consuming site. Revert or correct mistakes at once.
+2. Create a branch in this repository and make the change, following `CONTRIBUTING.md` and `datasets/README.md`.
+3. Open a pull request. The automated check (`node scripts/validate.mjs`) runs on every proposal: valid JSON, a correct index, required source details, and no keys, tokens or signed links.
+4. When the check passes, a trusted contributor may merge their own pull request. A failing check cannot be merged.
 
 Direct write access is granted per trusted GitHub account, not per website name. Do not share GitHub credentials between people or sites.
 
+This review path is for **shared reference data only**. Routine articles, digests and listings are not stored here and need no GitHub approval: they are published through each site's publishing API and its own editors.
+
 ### ChatGPT is a trusted contributor
 
-ChatGPT is approved to prepare and submit shared-data additions and corrections under the same source, safety, and validation rules. It may commit directly only when the specific GitHub account it is using already has repository write access. This trust designation does not create a GitHub identity or grant access by itself.
-
-Without direct write access, ChatGPT must open a pull request through its own authorised account or prepare a reviewable patch for the repository owner. Never share another person's GitHub credentials with an AI agent.
+ChatGPT is approved to prepare and submit shared-data additions and corrections under the same source, safety, and validation rules, through a pull request from a GitHub account that already has repository write access. This trust designation does not create a GitHub identity or grant access by itself. Never share another person's GitHub credentials with an AI agent.
 
 ### Everyone else
 
-Fork this repository, create a branch, and open a pull request. Explain the source, verification, and intended site use. Outside proposals wait for repository-owner review before merging.
+Fork this repository, create a branch, and open a pull request. Explain the source, verification, and intended site use. The same automated check runs, and outside proposals also wait for repository-owner review before merging.
 
-Site-specific private drafts and unreviewed imports do not belong here, even when a trusted account can push directly.
+Site-specific private drafts and unreviewed imports do not belong here, even from a trusted account.
 
 ## Public means public
 
