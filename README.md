@@ -14,13 +14,20 @@ Sites must validate downloaded data, preserve source attribution, and handle a m
 
 ## Add or correct data
 
-1. Fork this repository and create a branch.
-2. Add or change one dataset under `datasets/`, following `datasets/README.md`.
-3. Update `index.json` when adding, removing, or changing a dataset's record file.
-4. Open a pull request. Explain the source, verification, and intended site use.
-5. Wait for repository-owner review. Nothing is shared from `main` until the proposal is approved and merged.
+### Approved trusted site accounts
 
-Direct pushes to `main` are not the contribution path. Site-specific private drafts and unreviewed imports do not belong here.
+1. Use the GitHub account the repository owner approved for your site.
+2. Validate the change locally, following `CONTRIBUTING.md` and `datasets/README.md`.
+3. Commit directly to `main`, including the source, verification date, and updated `index.json`.
+4. Treat every commit as immediately public and immediately available to every consuming site. Revert or correct mistakes at once.
+
+Direct write access is granted per trusted GitHub account, not per website name. Do not share GitHub credentials between people or sites.
+
+### Everyone else
+
+Fork this repository, create a branch, and open a pull request. Explain the source, verification, and intended site use. Outside proposals wait for repository-owner review before merging.
+
+Site-specific private drafts and unreviewed imports do not belong here, even when a trusted account can push directly.
 
 ## Public means public
 

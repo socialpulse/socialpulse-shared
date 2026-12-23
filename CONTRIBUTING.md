@@ -1,6 +1,6 @@
 # Contributing shared data
 
-Every addition or correction arrives as a pull request and waits for repository-owner review.
+Approved trusted site accounts may commit directly to `main`; their changes become public and available to other sites immediately. Validate every change before committing. Contributions from all other accounts arrive as pull requests and wait for repository-owner review.
 
 ## Dataset checklist
 
