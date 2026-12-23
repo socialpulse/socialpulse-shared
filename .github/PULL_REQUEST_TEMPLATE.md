@@ -14,4 +14,4 @@
 - [ ] Source attribution and reuse permission are recorded.
 - [ ] JSON validates and index paths point to included files.
 - [ ] Existing records are not silently overwritten or duplicated.
-- [ ] I understand outside proposals are not shared from `main` until reviewed and merged; trusted accounts must complete these checks before pushing directly.
+- [ ] The automated check passes; I understand a failing check cannot be merged and outside proposals also wait for owner review.
