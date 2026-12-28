@@ -1,0 +1,1 @@
+IFT transliteration handout v1.3, from IndianFamilyTree. Start with README.md in this folder. `bun.lock` is left out; `package.json` lists the dependencies. Sanscript licence: licenses/Sanscript-MIT.txt.

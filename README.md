@@ -8,6 +8,7 @@ No GitHub sign-in or key is needed for public reads.
 
 - Dataset index: https://raw.githubusercontent.com/socialpulse/socialpulse-shared/main/index.json
 - Repository: https://github.com/socialpulse/socialpulse-shared
+- Shared tools and geography files: https://github.com/socialpulse/socialpulse-shared/tree/main/tools
 - Each dataset lives under `datasets/<dataset-id>/` and has its own `metadata.json` and records file.
 
 Sites must validate downloaded data, preserve source attribution, and handle a missing or changed feed honestly. A site must not treat presence here as editorial approval for content its own rules require it to hold.
@@ -41,6 +42,6 @@ Site-specific private drafts and unreviewed imports do not belong here, even fro
 
 Never add API keys, account credentials, session tokens, private settings, signed storage links, personal contact details, private member records, health records, or unpublished drafts. Do not add copied articles, images, or datasets unless reuse permission is recorded.
 
-This repository holds data and documentation only. It is not a replacement for any site's CMS, database, authentication, or moderation.
+This repository holds data, documentation and, under `tools/`, shared code that any network site may copy (see [`tools/README.md`](tools/README.md)): face-aware picture framing, transliteration typing and geography files. It is not a replacement for any site's CMS, database, authentication, or moderation.
 
 The private `socialpulse-projects` library remains separate for credential-free handovers that are not intended for public reading; credentials belong in approved secret settings, not in either repository.
