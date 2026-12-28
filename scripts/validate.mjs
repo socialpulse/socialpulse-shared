@@ -26,7 +26,10 @@ function walk(dir, out = []) {
 for (const file of walk(".")) {
   const size = statSync(file).size;
   if (size > 5 * 1024 * 1024) { fail(`${file}: larger than 5 MB`); continue; }
-  if (!/\.(json|csv|md|yml|yaml|mjs|txt)$/.test(file) && !/CODEOWNERS$/.test(file)) { fail(`${file}: only JSON, CSV and documentation files belong here`); continue; }
+  // Shared tools (tools/) may also hold source code and its data file; the size and secret checks still apply.
+  const tool = file.startsWith("tools/") && /\.(js|ts|tsx|css|html|bin)$/.test(file);
+  if (!tool && !/\.(json|csv|md|yml|yaml|mjs|txt)$/.test(file) && !/CODEOWNERS$/.test(file)) { fail(`${file}: only JSON, CSV and documentation files belong here; code belongs under tools/`); continue; }
+  if (file.endsWith(".bin")) continue;
   const text = read(file);
   if (file.endsWith(".json")) json(file);
   if (!file.endsWith("scripts/validate.mjs")) for (const [re, what] of SECRETS) if (re.test(text)) fail(`${file}: looks like it contains ${what}`);

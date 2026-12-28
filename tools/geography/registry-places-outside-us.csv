@@ -1,0 +1,372 @@
+place_id,kind,name,country_code,admin1,admin1_code,parent_place_id
+spl_k4p22rnb2c,country,Andorra,AD,,,
+spl_5spsmp7134,country,United Arab Emirates,AE,,,
+spl_4jg2sfchjc,country,Afghanistan,AF,,,
+spl_w74bbb583h,country,Antigua and Barbuda,AG,,,
+spl_2mvh3c7fv5,country,Anguilla,AI,,,
+spl_x4dd34fhjt,country,Albania,AL,,,
+spl_k4zrphv7dj,country,Armenia,AM,,,
+spl_t8bs89hwvn,country,Angola,AO,,,
+spl_dvt06bqfz9,country,Antarctica,AQ,,,
+spl_c0kst56jpv,country,Argentina,AR,,,
+spl_6qhhjxrj6v,country,American Samoa,AS,,,
+spl_xdkz5c7grx,country,Austria,AT,,,
+spl_kfpvqc0tpv,country,Australia,AU,,,
+spl_b7msp7zfj3,state,Australian Capital Territory,AU,Australian Capital Territory,ACT,spl_kfpvqc0tpv
+spl_g7wbshpbc6,state,New South Wales,AU,New South Wales,NSW,spl_kfpvqc0tpv
+spl_f0v3fz9z2w,state,Northern Territory,AU,Northern Territory,NT,spl_kfpvqc0tpv
+spl_0kvjfscstw,state,Queensland,AU,Queensland,QLD,spl_kfpvqc0tpv
+spl_b16bp5gnmw,state,South Australia,AU,South Australia,SA,spl_kfpvqc0tpv
+spl_vwgrvcrh59,state,Tasmania,AU,Tasmania,TAS,spl_kfpvqc0tpv
+spl_rfr5c62zcr,state,Victoria,AU,Victoria,VIC,spl_kfpvqc0tpv
+spl_kj77bsgdsn,state,Western Australia,AU,Western Australia,WA,spl_kfpvqc0tpv
+spl_rqg79ghc81,country,Aruba,AW,,,
+spl_cz3zmgwmdh,country,Åland Islands,AX,,,
+spl_djr6ph0hf9,country,Azerbaijan,AZ,,,
+spl_zp1kq0rpq7,country,Bosnia and Herzegovina,BA,,,
+spl_g1r737zjpx,country,Barbados,BB,,,
+spl_4qc2w9h4rh,country,Bangladesh,BD,,,
+spl_hkf6z21mc1,country,Belgium,BE,,,
+spl_7q4hv6crrh,country,Burkina Faso,BF,,,
+spl_gm2qn547v8,country,Bulgaria,BG,,,
+spl_t21h0vxc6q,country,Bahrain,BH,,,
+spl_60xrtpc2pt,country,Burundi,BI,,,
+spl_bwcx830d99,country,Benin,BJ,,,
+spl_gxv53v34fs,country,Saint Barthélemy,BL,,,
+spl_xksq6kz1x2,country,Bermuda,BM,,,
+spl_srth34rsq7,country,Brunei,BN,,,
+spl_s7hvs1dtjx,country,Bolivia,BO,,,
+spl_2tmhb0nq94,country,Caribbean Netherlands,BQ,,,
+spl_cbx1ffm21r,country,Brazil,BR,,,
+spl_tgdqh6qcz4,country,Bahamas,BS,,,
+spl_mp0331tp4s,country,Bhutan,BT,,,
+spl_6g02k7d282,country,Bouvet Island,BV,,,
+spl_3c91wb6jmg,country,Botswana,BW,,,
+spl_4rr2sj1qf9,country,Belarus,BY,,,
+spl_nhk41cjzd5,country,Belize,BZ,,,
+spl_31qd6j6dv4,city,Vancouver,CA,British Columbia,BC,spl_dg36cjjjmg
+spl_w0v11v6kcq,country,Canada,CA,,,
+spl_8hz9j4b49t,state,Alberta,CA,Alberta,AB,spl_w0v11v6kcq
+spl_dg36cjjjmg,state,British Columbia,CA,British Columbia,BC,spl_w0v11v6kcq
+spl_cs326g4kf7,state,Manitoba,CA,Manitoba,MB,spl_w0v11v6kcq
+spl_6ddq4xx5fd,state,New Brunswick,CA,New Brunswick,NB,spl_w0v11v6kcq
+spl_7rc87fhx5f,state,Newfoundland and Labrador,CA,Newfoundland and Labrador,NL,spl_w0v11v6kcq
+spl_9qwx5j8vck,state,Northwest Territories,CA,Northwest Territories,NT,spl_w0v11v6kcq
+spl_1qrkppq56h,state,Nova Scotia,CA,Nova Scotia,NS,spl_w0v11v6kcq
+spl_6q6k4rk8h6,state,Nunavut,CA,Nunavut,NU,spl_w0v11v6kcq
+spl_7md7b93296,state,Ontario,CA,Ontario,ON,spl_w0v11v6kcq
+spl_vq7gwz9mk2,state,Prince Edward Island,CA,Prince Edward Island,PE,spl_w0v11v6kcq
+spl_9bh367wmwk,state,Quebec,CA,Quebec,QC,spl_w0v11v6kcq
+spl_95t68k3mnh,state,Saskatchewan,CA,Saskatchewan,SK,spl_w0v11v6kcq
+spl_4g4ngg131k,state,Yukon,CA,Yukon,YT,spl_w0v11v6kcq
+spl_0n57ppp2wn,country,Cocos (Keeling) Islands,CC,,,
+spl_qw5j542q9k,country,DR Congo,CD,,,
+spl_pv2p7d5rts,country,Central African Republic,CF,,,
+spl_p41cq3jf3d,country,Congo,CG,,,
+spl_70k0mx0h6v,country,Switzerland,CH,,,
+spl_nvd76z5tkj,country,Ivory Coast,CI,,,
+spl_303p3rpq7m,country,Cook Islands,CK,,,
+spl_4v58d4gdpd,country,Chile,CL,,,
+spl_7434jw1gps,country,Cameroon,CM,,,
+spl_59bwg16447,country,China,CN,,,
+spl_2md1fn0ckt,country,Colombia,CO,,,
+spl_1hg1cr982m,country,Costa Rica,CR,,,
+spl_hj0nqn3c5j,country,Cuba,CU,,,
+spl_h9nx2b0shh,country,Cape Verde,CV,,,
+spl_m5jxcc2gmv,country,Curaçao,CW,,,
+spl_2cqnmks0dv,country,Christmas Island,CX,,,
+spl_85vf76qc1x,country,Cyprus,CY,,,
+spl_sgqzqgbxkq,country,Czechia,CZ,,,
+spl_hb4hbx3153,country,Germany,DE,,,
+spl_9g2m5rv28n,state,Baden-Württemberg,DE,Baden-Württemberg,BW,spl_hb4hbx3153
+spl_zdc2s30d8w,state,Bavaria,DE,Bavaria,BA,spl_hb4hbx3153
+spl_nfdtf6gd25,state,Berlin,DE,Berlin,BE,spl_hb4hbx3153
+spl_9dv5j7qc71,state,Brandenburg,DE,Brandenburg,BB,spl_hb4hbx3153
+spl_zb5qgsj6zw,state,Bremen,DE,Bremen,HB,spl_hb4hbx3153
+spl_pfk59zk9j4,state,Hamburg,DE,Hamburg,HH,spl_hb4hbx3153
+spl_qm88m1qrd0,state,Hesse,DE,Hesse,HE,spl_hb4hbx3153
+spl_04cv2kr5qq,state,Lower Saxony,DE,Lower Saxony,LS,spl_hb4hbx3153
+spl_7jjww2c6ks,state,Mecklenburg-Vorpommern,DE,Mecklenburg-Vorpommern,MV,spl_hb4hbx3153
+spl_bj63xpg8nd,state,North Rhine-Westphalia,DE,North Rhine-Westphalia,NRW,spl_hb4hbx3153
+spl_mr2qktt33g,state,Rhineland-Palatinate,DE,Rhineland-Palatinate,RP,spl_hb4hbx3153
+spl_v9pt8hjn61,state,Saarland,DE,Saarland,SL,spl_hb4hbx3153
+spl_j87g0h6tfp,state,Saxony,DE,Saxony,SA,spl_hb4hbx3153
+spl_fjn3gz0wr2,state,Saxony-Anhalt,DE,Saxony-Anhalt,SAX,spl_hb4hbx3153
+spl_nh1ds4v6sj,state,Schleswig-Holstein,DE,Schleswig-Holstein,SH,spl_hb4hbx3153
+spl_5p3k0zb0cq,state,Thuringia,DE,Thuringia,TH,spl_hb4hbx3153
+spl_5p854b9bk0,country,Djibouti,DJ,,,
+spl_ks78d2962s,country,Denmark,DK,,,
+spl_8481kqpmsr,country,Dominica,DM,,,
+spl_k8rmkmx67j,country,Dominican Republic,DO,,,
+spl_dxbgdm12gz,country,Algeria,DZ,,,
+spl_rw7jh2fth8,country,Ecuador,EC,,,
+spl_kwxrcdf64q,country,Estonia,EE,,,
+spl_09tpn6102p,country,Egypt,EG,,,
+spl_n7pw3j6t2q,country,Western Sahara,EH,,,
+spl_x6xkr0k6pb,country,Eritrea,ER,,,
+spl_90x5bg2rxb,country,Spain,ES,,,
+spl_r58b3c8hj5,country,Ethiopia,ET,,,
+spl_j1z871bp9j,country,Finland,FI,,,
+spl_jj5jxpcxzs,country,Fiji,FJ,,,
+spl_fts3hgcd5x,country,Falkland Islands,FK,,,
+spl_nghhx63c8m,country,Micronesia,FM,,,
+spl_8f04dn75hz,country,Faroe Islands,FO,,,
+spl_6cq77mzt1x,country,France,FR,,,
+spl_918gkrfsf2,country,Gabon,GA,,,
+spl_ptffhszpp1,country,United Kingdom,GB,,,
+spl_nmms63gv6r,country,Grenada,GD,,,
+spl_68wwn4zgd8,country,Georgia,GE,,,
+spl_wdstxzqvn1,country,French Guiana,GF,,,
+spl_p4xdqk6519,country,Guernsey,GG,,,
+spl_2b30ds6h47,country,Ghana,GH,,,
+spl_jkh94jxm91,country,Gibraltar,GI,,,
+spl_bdmsrnn4kg,country,Greenland,GL,,,
+spl_fmszjfw12h,country,Gambia,GM,,,
+spl_jhmpg90st4,country,Guinea,GN,,,
+spl_mm4qwcss3m,country,Guadeloupe,GP,,,
+spl_2n138gsmcn,country,Equatorial Guinea,GQ,,,
+spl_8n9314qmkb,country,Greece,GR,,,
+spl_0sh1dr94j7,country,South Georgia,GS,,,
+spl_pnvszr2q92,country,Guatemala,GT,,,
+spl_wcmzbthj42,country,Guam,GU,,,
+spl_z7c0fz98c4,country,Guinea-Bissau,GW,,,
+spl_m2hptf10t5,country,Guyana,GY,,,
+spl_1mggj2j22q,country,Hong Kong,HK,,,
+spl_hxgr1q0x4m,country,Heard Island and McDonald Islands,HM,,,
+spl_1cdgpf8609,country,Honduras,HN,,,
+spl_6s49k5c5qc,country,Croatia,HR,,,
+spl_bxpn1fh0h7,country,Haiti,HT,,,
+spl_cdh3cqqmzq,country,Hungary,HU,,,
+spl_zr6mt285j6,country,Indonesia,ID,,,
+spl_qtt26jm4qx,country,Ireland,IE,,,
+spl_t7r33c174k,country,Israel,IL,,,
+spl_j9173nhh0w,country,Isle of Man,IM,,,
+spl_v3qxnfjtfp,city,Kochi,IN,Kerala,KL,spl_htn9z3jm0t
+spl_s68fz7gkqk,country,India,IN,,,
+spl_ds9xvb64d0,state,Andaman and Nicobar Islands,IN,Andaman and Nicobar Islands,AN,spl_s68fz7gkqk
+spl_c832b8m329,state,Andhra Pradesh,IN,Andhra Pradesh,AP,spl_s68fz7gkqk
+spl_kq9bjznmtc,state,Arunachal Pradesh,IN,Arunachal Pradesh,AR,spl_s68fz7gkqk
+spl_ssg8ddxhv3,state,Assam,IN,Assam,AS,spl_s68fz7gkqk
+spl_90nhpqz6h8,state,Bihar,IN,Bihar,BR,spl_s68fz7gkqk
+spl_jr5hx1t3hk,state,Chandigarh,IN,Chandigarh,CH,spl_s68fz7gkqk
+spl_gkxrh942gm,state,Chhattisgarh,IN,Chhattisgarh,CG,spl_s68fz7gkqk
+spl_7n21dcc0t1,state,Dadra and Nagar Haveli and Daman and Diu,IN,Dadra and Nagar Haveli and Daman and Diu,DH,spl_s68fz7gkqk
+spl_k5hp0kjk6m,state,Delhi,IN,Delhi,DL,spl_s68fz7gkqk
+spl_r5h7405b6z,state,Goa,IN,Goa,GA,spl_s68fz7gkqk
+spl_8fdpst0s11,state,Gujarat,IN,Gujarat,GJ,spl_s68fz7gkqk
+spl_xq2vjgj9wb,state,Haryana,IN,Haryana,HR,spl_s68fz7gkqk
+spl_hdfmmmk4rq,state,Himachal Pradesh,IN,Himachal Pradesh,HP,spl_s68fz7gkqk
+spl_4fxxh311j0,state,Jammu and Kashmir,IN,Jammu and Kashmir,JK,spl_s68fz7gkqk
+spl_mzv67pmx5h,state,Jharkhand,IN,Jharkhand,JH,spl_s68fz7gkqk
+spl_vh26dbmjms,state,Karnataka,IN,Karnataka,KA,spl_s68fz7gkqk
+spl_htn9z3jm0t,state,Kerala,IN,Kerala,KL,spl_s68fz7gkqk
+spl_dt2wjchzfv,state,Ladakh,IN,Ladakh,LA,spl_s68fz7gkqk
+spl_5gdjbm002s,state,Lakshadweep,IN,Lakshadweep,LD,spl_s68fz7gkqk
+spl_3gbc6bk6bp,state,Madhya Pradesh,IN,Madhya Pradesh,MP,spl_s68fz7gkqk
+spl_rb66x2px1j,state,Maharashtra,IN,Maharashtra,MH,spl_s68fz7gkqk
+spl_gfqs9ctnp7,state,Manipur,IN,Manipur,MN,spl_s68fz7gkqk
+spl_ts21ws3gbf,state,Meghalaya,IN,Meghalaya,ML,spl_s68fz7gkqk
+spl_czhp1bsbb2,state,Mizoram,IN,Mizoram,MZ,spl_s68fz7gkqk
+spl_27xxhm2v85,state,Nagaland,IN,Nagaland,NL,spl_s68fz7gkqk
+spl_9t3wh1stfn,state,Odisha,IN,Odisha,OD,spl_s68fz7gkqk
+spl_9fcw8x2627,state,Puducherry,IN,Puducherry,PY,spl_s68fz7gkqk
+spl_n392v5g8hg,state,Punjab,IN,Punjab,PB,spl_s68fz7gkqk
+spl_mqbsk85gt7,state,Rajasthan,IN,Rajasthan,RJ,spl_s68fz7gkqk
+spl_1zt1g4r969,state,Sikkim,IN,Sikkim,SK,spl_s68fz7gkqk
+spl_q0068cpj9d,state,Tamil Nadu,IN,Tamil Nadu,TN,spl_s68fz7gkqk
+spl_889kqz7516,state,Telangana,IN,Telangana,TS,spl_s68fz7gkqk
+spl_39rdc8rwf2,state,Tripura,IN,Tripura,TR,spl_s68fz7gkqk
+spl_t2dhr858zm,state,Uttar Pradesh,IN,Uttar Pradesh,UP,spl_s68fz7gkqk
+spl_gc2v9kg4m0,state,Uttarakhand,IN,Uttarakhand,UK,spl_s68fz7gkqk
+spl_vm22g7wvqs,state,West Bengal,IN,West Bengal,WB,spl_s68fz7gkqk
+spl_c27dsm1xx0,country,British Indian Ocean Territory,IO,,,
+spl_dccpkndjqc,country,Iraq,IQ,,,
+spl_dfzsv6mjff,country,Iran,IR,,,
+spl_22vpx7rjzr,country,Iceland,IS,,,
+spl_p4t5rn0194,country,Italy,IT,,,
+spl_jbgc32f21s,country,Jersey,JE,,,
+spl_x5rtf7zn60,country,Jamaica,JM,,,
+spl_35mmrt4mv2,country,Jordan,JO,,,
+spl_gzqvcmqm6n,country,Japan,JP,,,
+spl_hw5f6mjkd4,state,Aichi,JP,Aichi,23,spl_gzqvcmqm6n
+spl_xd02f5c09x,state,Akita,JP,Akita,05,spl_gzqvcmqm6n
+spl_6fq6t3s8xj,state,Aomori,JP,Aomori,02,spl_gzqvcmqm6n
+spl_13fp8pzmt4,state,Chiba,JP,Chiba,12,spl_gzqvcmqm6n
+spl_9x0nzck1c7,state,Ehime,JP,Ehime,38,spl_gzqvcmqm6n
+spl_rk47f8dhsk,state,Fukui,JP,Fukui,18,spl_gzqvcmqm6n
+spl_c8rxhqqzwz,state,Fukuoka,JP,Fukuoka,40,spl_gzqvcmqm6n
+spl_82s8g32b8p,state,Fukushima,JP,Fukushima,07,spl_gzqvcmqm6n
+spl_p2b9jhxg3d,state,Gifu,JP,Gifu,21,spl_gzqvcmqm6n
+spl_z1x0mxs5ss,state,Gunma,JP,Gunma,10,spl_gzqvcmqm6n
+spl_m0vw9x4n6h,state,Hiroshima,JP,Hiroshima,34,spl_gzqvcmqm6n
+spl_qjrt1303zf,state,Hokkaido,JP,Hokkaido,01,spl_gzqvcmqm6n
+spl_vhkgj32n6p,state,Hyogo,JP,Hyogo,28,spl_gzqvcmqm6n
+spl_0bcqssg6cb,state,Ibaraki,JP,Ibaraki,08,spl_gzqvcmqm6n
+spl_821spxkf9g,state,Ishikawa,JP,Ishikawa,17,spl_gzqvcmqm6n
+spl_hqkd9r497v,state,Iwate,JP,Iwate,03,spl_gzqvcmqm6n
+spl_sk3kj4qfpn,state,Kagawa,JP,Kagawa,37,spl_gzqvcmqm6n
+spl_2xsm82kr2s,state,Kagoshima,JP,Kagoshima,46,spl_gzqvcmqm6n
+spl_m6sssjjjkj,state,Kanagawa,JP,Kanagawa,14,spl_gzqvcmqm6n
+spl_5rcn3p5kk3,state,Kochi,JP,Kochi,39,spl_gzqvcmqm6n
+spl_jt0pz087v0,state,Kumamoto,JP,Kumamoto,43,spl_gzqvcmqm6n
+spl_1k69g1j13t,state,Kyoto,JP,Kyoto,26,spl_gzqvcmqm6n
+spl_v2nw674kfn,state,Mie,JP,Mie,24,spl_gzqvcmqm6n
+spl_kbjd53745h,state,Miyagi,JP,Miyagi,04,spl_gzqvcmqm6n
+spl_13c35p9ggv,state,Miyazaki,JP,Miyazaki,45,spl_gzqvcmqm6n
+spl_3djp5n7n25,state,Nagano,JP,Nagano,20,spl_gzqvcmqm6n
+spl_xmhn7jb48j,state,Nagasaki,JP,Nagasaki,42,spl_gzqvcmqm6n
+spl_vvcfvs62nh,state,Nara,JP,Nara,29,spl_gzqvcmqm6n
+spl_3bdzb2cps1,state,Niigata,JP,Niigata,15,spl_gzqvcmqm6n
+spl_3q1ff2jkrc,state,Oita,JP,Oita,44,spl_gzqvcmqm6n
+spl_j4dkk6gbh6,state,Okayama,JP,Okayama,33,spl_gzqvcmqm6n
+spl_k884ctmwk6,state,Okinawa,JP,Okinawa,47,spl_gzqvcmqm6n
+spl_xxks6wg24j,state,Osaka,JP,Osaka,27,spl_gzqvcmqm6n
+spl_4r924bqvsz,state,Saga,JP,Saga,41,spl_gzqvcmqm6n
+spl_d4qdvprd8v,state,Saitama,JP,Saitama,11,spl_gzqvcmqm6n
+spl_w1n2g14v14,state,Shiga,JP,Shiga,25,spl_gzqvcmqm6n
+spl_xcqx9dj5kh,state,Shimane,JP,Shimane,32,spl_gzqvcmqm6n
+spl_ds5cqbfm80,state,Shizuoka,JP,Shizuoka,22,spl_gzqvcmqm6n
+spl_4v707xgsvd,state,Tochigi,JP,Tochigi,09,spl_gzqvcmqm6n
+spl_fv0tcqv15f,state,Tokushima,JP,Tokushima,36,spl_gzqvcmqm6n
+spl_xh0vn7n4q8,state,Tokyo,JP,Tokyo,13,spl_gzqvcmqm6n
+spl_j6fsvpz4f5,state,Tottori,JP,Tottori,31,spl_gzqvcmqm6n
+spl_d9mgscmzxw,state,Toyama,JP,Toyama,16,spl_gzqvcmqm6n
+spl_6pq19kx65d,state,Wakayama,JP,Wakayama,30,spl_gzqvcmqm6n
+spl_z7n123jgq1,state,Yamagata,JP,Yamagata,06,spl_gzqvcmqm6n
+spl_m45mgf42xt,state,Yamaguchi,JP,Yamaguchi,35,spl_gzqvcmqm6n
+spl_f24ggp0wf1,state,Yamanashi,JP,Yamanashi,19,spl_gzqvcmqm6n
+spl_rn0hrxsrf0,country,Kenya,KE,,,
+spl_d7k3wgwscm,country,Kyrgyzstan,KG,,,
+spl_fpv5ddbqcc,country,Cambodia,KH,,,
+spl_d8gv2nd1r8,country,Kiribati,KI,,,
+spl_w1k3stdp13,country,Comoros,KM,,,
+spl_jv2z6mm4gh,country,Saint Kitts and Nevis,KN,,,
+spl_kv2dnvbhz0,country,North Korea,KP,,,
+spl_8g65zchf2g,country,South Korea,KR,,,
+spl_66mg1h3vj8,country,Kuwait,KW,,,
+spl_rpkf1c3wj7,country,Cayman Islands,KY,,,
+spl_xbpbvtm8h2,country,Kazakhstan,KZ,,,
+spl_p03n0hh89n,country,Laos,LA,,,
+spl_8gng46rhbd,country,Lebanon,LB,,,
+spl_9phgstx31q,country,Saint Lucia,LC,,,
+spl_tbhc3r93tp,country,Liechtenstein,LI,,,
+spl_cdkrgsc7cs,country,Sri Lanka,LK,,,
+spl_j1wncq97tg,country,Liberia,LR,,,
+spl_4r6584czn9,country,Lesotho,LS,,,
+spl_8nw89841c1,country,Lithuania,LT,,,
+spl_cvz678s35c,country,Luxembourg,LU,,,
+spl_25pxrz5mjz,country,Latvia,LV,,,
+spl_pcsfsf5140,country,Libya,LY,,,
+spl_p7rdfkbmcb,country,Morocco,MA,,,
+spl_js1016qjk5,country,Monaco,MC,,,
+spl_rp8pcmqnjf,country,Moldova,MD,,,
+spl_kg5k3hvhj0,country,Montenegro,ME,,,
+spl_2n7cz0h4z2,country,Saint Martin,MF,,,
+spl_hmbxk32b9t,country,Madagascar,MG,,,
+spl_fxjw7nnpqd,country,Marshall Islands,MH,,,
+spl_48rfp1p8fg,country,North Macedonia,MK,,,
+spl_1c78j2f1ww,country,Mali,ML,,,
+spl_k08jsssjqf,country,Myanmar,MM,,,
+spl_csv36m3734,country,Mongolia,MN,,,
+spl_9kbmmw660d,country,Macau,MO,,,
+spl_126g21k9wb,country,Northern Mariana Islands,MP,,,
+spl_fh60rgk8z9,country,Martinique,MQ,,,
+spl_mksvmkmffd,country,Mauritania,MR,,,
+spl_mr0cb2cqwf,country,Montserrat,MS,,,
+spl_063kstfq4c,country,Malta,MT,,,
+spl_zsrd95b7m6,country,Mauritius,MU,,,
+spl_sj339s4hbk,country,Maldives,MV,,,
+spl_1xq3nt1s4r,country,Malawi,MW,,,
+spl_q3v6hrb94b,country,Mexico,MX,,,
+spl_62d11nstqn,country,Malaysia,MY,,,
+spl_q472dvnqc7,country,Mozambique,MZ,,,
+spl_zh48thv1sm,country,Namibia,NA,,,
+spl_p722qb9fsj,country,New Caledonia,NC,,,
+spl_1bg1s6nb57,country,Niger,NE,,,
+spl_2rsjm2kk73,country,Norfolk Island,NF,,,
+spl_z6mht31nth,country,Nigeria,NG,,,
+spl_m9jcjtn99p,country,Nicaragua,NI,,,
+spl_pdp5jcnm31,country,Netherlands,NL,,,
+spl_fpv26zfqz5,country,Norway,NO,,,
+spl_vrg2cnzbcf,country,Nepal,NP,,,
+spl_52d48bmh37,country,Nauru,NR,,,
+spl_0dcssxz10z,country,Niue,NU,,,
+spl_jdkmt08fwq,country,New Zealand,NZ,,,
+spl_dtzzxvqvxj,country,Oman,OM,,,
+spl_r2x42fbtd0,country,Panama,PA,,,
+spl_fth2bwm6p1,country,Peru,PE,,,
+spl_h2bn91gnfx,country,French Polynesia,PF,,,
+spl_b5vffq0k9m,country,Papua New Guinea,PG,,,
+spl_jt0zg3qrht,country,Philippines,PH,,,
+spl_q6vpbrv86w,country,Pakistan,PK,,,
+spl_b47hsmhswq,country,Poland,PL,,,
+spl_gbcd34sb6p,country,Saint Pierre and Miquelon,PM,,,
+spl_mjjc6jpch3,country,Pitcairn Islands,PN,,,
+spl_zxvjg8crxz,country,Puerto Rico,PR,,,
+spl_ssh0vnn2sw,country,Palestine,PS,,,
+spl_6w31s5bq94,country,Portugal,PT,,,
+spl_9t68t653nf,country,Palau,PW,,,
+spl_d9mnkgzn4s,country,Paraguay,PY,,,
+spl_k3jxm9vnfj,country,Qatar,QA,,,
+spl_fzmxvh4mz3,country,Réunion,RE,,,
+spl_4bxv27j61w,country,Romania,RO,,,
+spl_44qhkc9vbr,country,Serbia,RS,,,
+spl_p1qsfrttm6,country,Russia,RU,,,
+spl_tr6gqn5s8z,country,Rwanda,RW,,,
+spl_njcgx92m7k,country,Saudi Arabia,SA,,,
+spl_br9092bf27,country,Solomon Islands,SB,,,
+spl_v2g61stw8b,country,Seychelles,SC,,,
+spl_k8181bfc5n,country,Sudan,SD,,,
+spl_kchkr1ssr3,country,Sweden,SE,,,
+spl_60mx4cssdp,country,Singapore,SG,,,
+spl_f31kmszpjc,country,"Saint Helena, Ascension and Tristan da Cunha",SH,,,
+spl_k5ps4tkrhz,country,Slovenia,SI,,,
+spl_pm0x3c0qn5,country,Svalbard and Jan Mayen,SJ,,,
+spl_bp59tjsbbt,country,Slovakia,SK,,,
+spl_1kdd8kk3rs,country,Sierra Leone,SL,,,
+spl_qqxnhmrmc2,country,San Marino,SM,,,
+spl_3x1jb9c0tc,country,Senegal,SN,,,
+spl_3fvmmh8jfs,country,Somalia,SO,,,
+spl_x1vmgr20dp,country,Suriname,SR,,,
+spl_j5m2fs6zk9,country,South Sudan,SS,,,
+spl_vvhhk19kbx,country,São Tomé and Príncipe,ST,,,
+spl_n6s98197s0,country,El Salvador,SV,,,
+spl_md3c1k35zw,country,Sint Maarten,SX,,,
+spl_72zcbzsp04,country,Syria,SY,,,
+spl_qj88fq8p1j,country,Eswatini,SZ,,,
+spl_z3bnxm6hg1,country,Turks and Caicos Islands,TC,,,
+spl_9x84hph63p,country,Chad,TD,,,
+spl_m5j2nsz4m5,country,French Southern and Antarctic Lands,TF,,,
+spl_0ndrdk5x5j,country,Togo,TG,,,
+spl_vcqt0740fd,country,Thailand,TH,,,
+spl_ss9s032wjs,country,Tajikistan,TJ,,,
+spl_t1q3k6g4p9,country,Tokelau,TK,,,
+spl_4vbbncp2k8,country,Timor-Leste,TL,,,
+spl_k8jb6p02r8,country,Turkmenistan,TM,,,
+spl_kct2s4b3sg,country,Tunisia,TN,,,
+spl_5h7np5br2t,country,Tonga,TO,,,
+spl_h3dgwbbcks,country,Türkiye,TR,,,
+spl_bbkps041cx,country,Trinidad and Tobago,TT,,,
+spl_6818xm99d8,country,Tuvalu,TV,,,
+spl_mbcvzpmwgb,country,Taiwan,TW,,,
+spl_pwsc237vvp,country,Tanzania,TZ,,,
+spl_1fpnjqn271,country,Ukraine,UA,,,
+spl_d3vmbd2zk0,country,Uganda,UG,,,
+spl_f4bgnpf34c,country,United States Minor Outlying Islands,UM,,,
+spl_mgrp9dpkqv,country,Uruguay,UY,,,
+spl_14nmdsg0jf,country,Uzbekistan,UZ,,,
+spl_451dnh62qx,country,Vatican City,VA,,,
+spl_j0q03gcfp8,country,Saint Vincent and the Grenadines,VC,,,
+spl_31g0jk6g9s,country,Venezuela,VE,,,
+spl_kw7hmbm902,country,British Virgin Islands,VG,,,
+spl_vs8mp79rr9,country,United States Virgin Islands,VI,,,
+spl_3w71dzsdzr,country,Vietnam,VN,,,
+spl_8kjn1xvjkz,country,Vanuatu,VU,,,
+spl_mspcw430b1,country,Wallis and Futuna,WF,,,
+spl_v51xz94166,country,Samoa,WS,,,
+spl_5n9c57bhhn,country,Kosovo,XK,,,
+spl_hx2rzwh7d8,country,Yemen,YE,,,
+spl_n2r03f50bf,country,Mayotte,YT,,,
+spl_3wwgz4j5q2,country,South Africa,ZA,,,
+spl_sw19f5s914,country,Zambia,ZM,,,
+spl_mt6w7drg8m,country,Zimbabwe,ZW,,,

@@ -1,0 +1,23 @@
+{
+  "format_version": 1,
+  "source": "usapulse",
+  "version": "f5090edc2b237645e696ff0698e03e43eb51da35a49e78220600a536f894dfe3",
+  "count": 53764,
+  "saved_address_choices": 0,
+  "csv_url": "https://usapulse.net/socialpulse/locality-portals.csv",
+  "mode": "authoritative-for-usapulse-records",
+  "counts": {
+    "CDP": 12091,
+    "Census tract": 2337,
+    "County or equivalent": 3144,
+    "Neighborhood": 188,
+    "Special statistical area": 7,
+    "State or territory": 56,
+    "borough": 1219,
+    "city": 10239,
+    "community": 316,
+    "town": 7870,
+    "township": 12566,
+    "village": 3731
+  }
+}
