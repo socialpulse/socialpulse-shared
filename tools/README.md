@@ -5,6 +5,7 @@ Code and reference files any network site may copy into its own project. Copy th
 | Folder | What it is | From |
 |---|---|---|
 | [`face-frame/`](face-frame/) | Positions a person's picture so the whole face and head show in a fixed frame. Runs in the visitor's browser, no outside service. | OurMemorials.net |
+| [`share-image/`](share-image/) | Makes the 1200 × 630 sharing picture for Facebook and other link previews with the whole head kept, and carries the credit and licence over. Browser or server, no outside service. | SocialPulse.com |
 | [`transliteration/`](transliteration/) | Typing in English letters into Malayalam and other Indian scripts, English phonetic name display and name search. | IndianFamilyTree |
 | [`geography/`](geography/) | Place lists held by SocialPulse.com: WorldPulse directory, registry places outside the United States, India and United States place list, USAPulse locality list details. | SocialPulse.com |
 
