@@ -1,5 +1,12 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23",
-  "datasets": []
+  "updated_at": "2026-12-31",
+  "datasets": [
+    {
+      "id": "world-of-joy-500-quotations",
+      "title": "World of Joy: 500 daily quotations",
+      "metadata": "datasets/world-of-joy-500-quotations/metadata.json",
+      "records": "datasets/world-of-joy-500-quotations/records.csv"
+    }
+  ]
 }
