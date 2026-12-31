@@ -1,0 +1,11 @@
+{
+  "id": "world-of-joy-500-quotations",
+  "title": "World of Joy: 500 daily quotations",
+  "description": "The 500 quotations WorldofJoy.com shows as its daily Words of Joy, in rotation order, each with its author, the historical anthology it was taken from, a link to that anthology and an attribution note.",
+  "source_name": "WorldofJoy.com",
+  "source_url": "https://worldofjoy.com/quotes/world-of-joy-500-quotations.csv",
+  "verified_at": "2026-12-31",
+  "verified_by": "Lovable agent for T George (file compared byte for byte with the published WorldofJoy.com copy; attributions not independently checked)",
+  "reuse_permission": "Collection supplied by T George, owner of WorldofJoy.com, for use across Social Pulse network sites. Quotations are taken from historical anthologies hosted by Project Gutenberg; show each row's source and attribution note with the quotation.",
+  "records_file": "records.csv"
+}
